@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIP Promo Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <!-- Uses onmouseover and onmouseout -->
+    <h1 id="heading" onmouseover="highlightTitle()" onmouseout="resetTitle()">
+      Welcome to the VIP Store
+    </h1>
+
+    <p class="subtitle">Hover over the title above to see it glow!</p>
+
+    <!-- Uses ondblclick -->
+    <div id="promoBox" ondblclick="unlockSale()">
+      Double-click this box to reveal today's secret deal!
+    </div>
+
+    <!-- Uses onclick -->
+    <div class="buttons">
+      <button onclick="greetUser()">Claim VIP Greeting</button>
+      <button id="themeBtn" onclick="toggleTheme()">Switch to Dark Mode</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

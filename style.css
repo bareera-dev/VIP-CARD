@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: black;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  padding: 20px;
+}
+
+.card {
+  border: 2px solid #cccccc;
+  border-radius: 16px;
+  padding: 40px 30px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  opacity: 0.75;
+  margin-bottom: 25px;
+}
+
+#promoBox {
+  padding: 25px 15px;
+  border: 2px dashed #7963d2;
+  border-radius: 12px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  cursor: pointer;
+  user-select: none; /* Prevents text highlighting on double-click */
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #5b46b6;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+}
